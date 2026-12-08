@@ -1788,5 +1788,15 @@
     "date": "2026-12-06",
     "distanceKm": 4.2,
     "type": "Walk"
+  },
+  {
+    "date": "2026-12-07",
+    "distanceKm": 1,
+    "type": "Walk"
+  },
+  {
+    "date": "2026-12-08",
+    "distanceKm": 1,
+    "type": "Walk"
   }
 ]
